@@ -87,6 +87,3 @@ Follow the Cadence server repository instructions if you need a locally built CL
 For Temporal-only capabilities or unsupported SDK surfaces in this repository, see:
 
 - `references/non-compatible/README.md`
-- `references/typescript/README.md`
-- `references/python/README.md`
-- `references/dotnet/README.md`

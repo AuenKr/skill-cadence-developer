@@ -2,6 +2,14 @@
 
 A Cadence-focused development skill for building and debugging applications with the official Cadence surface area.
 
+## Install
+
+```bash
+npx skills add AuenKr/skill-cadence-developer
+```
+
+This repository exposes a root `SKILL.md`, so `npx skills` can install it directly from GitHub.
+
 This repository now targets:
 
 - Cadence core concepts
@@ -41,6 +49,7 @@ See `references/non-compatible/README.md`.
 - `references/core/` for Cadence concepts and operational guidance
 - `references/go/` for Cadence Go SDK guidance
 - `references/java/` for Cadence Java SDK guidance
+- `SKILL.md` for the installable agent skill entrypoint
 
 ## Cadence Docs
 
